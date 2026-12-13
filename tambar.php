@@ -6,7 +6,6 @@
  * Version:           3.0.6
  * Requires PHP:      7.4
  * Requires at least: 4.6
- * Tested up to:      7.1
  * Author:            Yan Metelitsa
  * Author URI:        https://yanmet.com/
  * License:           GPLv3
