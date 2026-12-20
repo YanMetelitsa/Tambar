@@ -1,7 +1,7 @@
 === Tambar – Bottom Admin Bar ===
 Contributors: yanmetelitsa
 Tags: admin, adminbar, bar, bottom bar, toolbar
-Stable tag: 3.0.6
+Stable tag: 3.0.7
 Requires PHP: 7.4
 Requires at least: 4.6
 Tested up to: 7.2
@@ -44,6 +44,13 @@ The `body_class()` function generates essential CSS classes that the plugin reli
 3. Settings Page
 
 == Changelog ==
+
+= 3.0.7 =
+
+*Changed*
+
+* Switcher appearance
+* Improved [Query Monitor](https://wordpress.org/plugins/query-monitor/) integration
 
 = 3.0.6 =
 

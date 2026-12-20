@@ -10,8 +10,6 @@
 html {
   transition: margin var(--tambar-animation);
   /* Desktop */
-  /* Mobile */
-  /* Hidden */
 }
 @media screen and (min-width: 783px) {
   html {
@@ -22,6 +20,9 @@ html {
     margin-bottom: var(--tambar-admin-bar-size) !important;
   }
 }
+html {
+  /* Mobile */
+}
 @media screen and (max-width: 782px) {
   html {
     /* Bottom */
@@ -30,6 +31,9 @@ html {
     margin-top: 0 !important;
     margin-bottom: var(--tambar-admin-bar-size) !important;
   }
+}
+html {
+  /* Hidden */
 }
 html:has(body.tambar-hidden) {
   margin-top: 0 !important;
@@ -42,7 +46,6 @@ html:has(body.tambar-hidden) {
   transition: translate var(--tambar-animation);
   position: fixed;
   /* Bottom */
-  /* Hidden */
 }
 @media screen and (min-width: 783px) {
   body.tambar-desktop-bottom #wpadminbar {
@@ -68,26 +71,51 @@ html:has(body.tambar-hidden) {
     bottom: 100%;
   }
 }
+#wpadminbar {
+  /* Hidden */
+}
 body.tambar-hidden #wpadminbar {
   translate: 0 calc(0px - var(--tambar-admin-bar-size) * var(--translate-k));
 }
 
 /* Switcher */
 #tambar-switcher {
+  --border-radius: 2px;
   background-color: #2c3338;
   width: var(--tambar-switcher-size);
   height: var(--tambar-switcher-size);
+  border-radius: 0 0 var(--border-radius) var(--border-radius);
   transition: top var(--tambar-animation), bottom var(--tambar-animation);
   cursor: pointer;
   position: fixed;
   top: var(--tambar-admin-bar-size);
   left: var(--tambar-switcher-size);
+  overflow: hidden;
   z-index: 99999;
+  /* Alert */
+}
+#tambar-switcher.has-alert::before {
+  content: "";
+  background-color: #ff6900;
+  width: 100%;
+  height: 3px;
+  position: absolute;
+  bottom: 0;
+}
+@media screen and (min-width: 783px) {
+  body.tambar-desktop-bottom #tambar-switcher.has-alert::before {
+    top: 0;
+    bottom: unset;
+  }
+}
+@media screen and (max-width: 782px) {
+  body.tambar-mobile-bottom #tambar-switcher.has-alert::before {
+    top: 0;
+    bottom: unset;
+  }
+}
+#tambar-switcher {
   /* Icon */
-  /* Bottom */
-  /* Right */
-  /* Hidden top */
-  /* Hidden bottom */
 }
 #tambar-switcher::after {
   --init-rotation: 0deg;
@@ -101,7 +129,6 @@ body.tambar-hidden #wpadminbar {
   rotate: var(--init-rotation);
   position: absolute;
   /* Bottom */
-  /* Hidden */
 }
 @media screen and (min-width: 783px) {
   body.tambar-desktop-bottom #tambar-switcher::after {
@@ -113,20 +140,36 @@ body.tambar-hidden #wpadminbar {
     --init-rotation: 180deg;
   }
 }
+#tambar-switcher::after {
+  /* Hidden */
+}
 body.tambar-hidden #tambar-switcher::after {
   rotate: calc(var(--init-rotation) + 180deg);
 }
+@media screen and (max-width: 782px) {
+  #tambar-switcher {
+    --border-radius: 4px;
+  }
+}
+#tambar-switcher {
+  /* Bottom */
+}
 @media screen and (min-width: 783px) {
   body.tambar-desktop-bottom #tambar-switcher {
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
     top: unset;
     bottom: var(--tambar-admin-bar-size);
   }
 }
 @media screen and (max-width: 782px) {
   body.tambar-mobile-bottom #tambar-switcher {
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
     top: unset;
     bottom: var(--tambar-admin-bar-size);
   }
+}
+#tambar-switcher {
+  /* Right */
 }
 @media screen and (min-width: 783px) {
   body.tambar-switcher-desktop-right #tambar-switcher {
@@ -140,6 +183,9 @@ body.tambar-hidden #tambar-switcher::after {
     right: var(--tambar-switcher-size);
   }
 }
+#tambar-switcher {
+  /* Hidden top */
+}
 @media screen and (min-width: 783px) {
   body.tambar-hidden.tambar-desktop-top #tambar-switcher {
     top: 0;
@@ -149,6 +195,9 @@ body.tambar-hidden #tambar-switcher::after {
   body.tambar-hidden.tambar-mobile-top #tambar-switcher {
     top: 0;
   }
+}
+#tambar-switcher {
+  /* Hidden bottom */
 }
 @media screen and (min-width: 783px) {
   body.tambar-hidden.tambar-desktop-bottom #tambar-switcher {

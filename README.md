@@ -38,6 +38,13 @@ The `body_class()` function generates essential CSS classes that the plugin reli
 
 # Changelog
 
+## 3.0.7
+
+*Changed*
+
+* Switcher appearance
+* Improved [Query Monitor](https://wordpress.org/plugins/query-monitor/) integration
+
 ## 3.0.6
 
 *Fixed*
