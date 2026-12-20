@@ -80,6 +80,7 @@ body.tambar-hidden #wpadminbar {
 
 /* Switcher */
 #tambar-switcher {
+  --side-margin: var( --tambar-switcher-size );
   --border-radius: 2px;
   background-color: #2c3338;
   width: var(--tambar-switcher-size);
@@ -89,7 +90,7 @@ body.tambar-hidden #wpadminbar {
   cursor: pointer;
   position: fixed;
   top: var(--tambar-admin-bar-size);
-  left: var(--tambar-switcher-size);
+  left: var(--side-margin);
   overflow: hidden;
   z-index: 99999;
   /* Alert */
@@ -148,6 +149,7 @@ body.tambar-hidden #tambar-switcher::after {
 }
 @media screen and (max-width: 782px) {
   #tambar-switcher {
+    --side-margin: calc( var( --tambar-switcher-size ) / 2 );
     --border-radius: 4px;
   }
 }
@@ -174,13 +176,13 @@ body.tambar-hidden #tambar-switcher::after {
 @media screen and (min-width: 783px) {
   body.tambar-switcher-desktop-right #tambar-switcher {
     left: unset;
-    right: var(--tambar-switcher-size);
+    right: var(--side-margin);
   }
 }
 @media screen and (max-width: 782px) {
   body.tambar-switcher-mobile-right #tambar-switcher {
     left: unset;
-    right: var(--tambar-switcher-size);
+    right: var(--side-margin);
   }
 }
 #tambar-switcher {

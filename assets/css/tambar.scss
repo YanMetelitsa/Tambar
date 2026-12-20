@@ -133,6 +133,7 @@ html {
 
 /* Switcher */
 #tambar-switcher {
+	--side-margin:   var( --tambar-switcher-size );
 	--border-radius: 2px;
 
 	background-color: #2c3338;
@@ -146,7 +147,7 @@ html {
 
 	position: fixed;
 	top: var( --tambar-admin-bar-size );
-	left: var( --tambar-switcher-size );
+	left: var( --side-margin );
 	overflow: hidden;
 	z-index: 99999;
 
@@ -195,6 +196,7 @@ html {
 	}
 
 	@include tambar-mobile {
+		--side-margin:   calc( var( --tambar-switcher-size ) / 2 );
 		--border-radius: 4px;
 	}
 
@@ -209,7 +211,7 @@ html {
 	/* Right */
 	@include tambar-right {
 		left: unset;
-		right: var( --tambar-switcher-size );
+		right: var( --side-margin );
 	}
 
 	/* Hidden top */
